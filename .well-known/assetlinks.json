@@ -1,0 +1,12 @@
+﻿[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.sharpersplats.quest",
+      "sha256_cert_fingerprints": [
+        "4A:0F:ED:6F:F0:FB:80:83:FE:CE:68:15:70:D9:71:DC:91:C9:D6:1D:94:E1:94:FE:89:6C:33:74:E1:E7:69:A0"
+      ]
+    }
+  }
+]
