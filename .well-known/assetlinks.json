@@ -8,5 +8,15 @@
         "4A:0F:ED:6F:F0:FB:80:83:FE:CE:68:15:70:D9:71:DC:91:C9:D6:1D:94:E1:94:FE:89:6C:33:74:E1:E7:69:A0"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.sharpersplats.meta",
+      "sha256_cert_fingerprints": [
+        "30:C3:15:8A:1A:AB:5B:AB:41:6E:F2:24:76:94:7E:33:85:65:5E:CE:25:38:19:C9:26:D9:04:AC:CD:BC:92:DE"
+      ]
+    }
   }
 ]
